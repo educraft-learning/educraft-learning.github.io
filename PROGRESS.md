@@ -17,3 +17,5 @@ EDU-CP006: local layout smoke test PASS 3/3 assertions on synthetic page; eviden
 CP007 continuation: vision fixture, strict evaluator and runbook prepared. Model inference NOT RUN; transformers absent locally, GPU not confirmed. Verify license and revision, then execute on GPU. Earlier OCR/layout recorded results require independent reproduction before release acceptance.
 
 CP009: locally executed equivalent extract function with synthetic English page; exact text and review flag assertions passed, empty and 31-input rejection passed. Added prototype/test_extract.py (committed test file itself NOT RUN). CLI and valid 30-page batch NOT RUN. Next structured content review and static renderer. Prior benchmarks still require independent reproduction.
+
+CP011: content record builder added; local execution passed six assertions/checks (source preservation, no approval, empty hints, pending review, unsupported language and empty input rejection). No AI-generated lessons or real curriculum run yet. Owner requires separate scientific hints, no autonomous corrections, PDF and PNG exports. Next validate schema and implement reviewed content renderer.
