@@ -9,3 +9,5 @@ EDU-CP003: OCR smoke script and requirements committed. Equivalent local procedu
 EDU-CP004: executed local bilingual synthetic OCR robustness benchmark, 18/20 exact, English 10/10, Arabic 8/10; tilt and blur failures. See research/OCR_ROBUST_REPORT.md and results/ocr-robust-local.json. Next preprocessing recovery and PaddleOCR comparison. No real scans or Kaggle run yet.
 
 Owner language decision: English-first, Arabic optional, multilingual-ready. See LANGUAGE_POLICY.md. Prioritize English prototype and benchmark work; Arabic support is separately validated and must not delay English release.
+
+EDU-CP005: executed English preprocessing experiment locally, raw 4/5 exact, enhanced 5/5; one synthetic paragraph only. Evidence research/results/ocr-preprocessing-local.json. Next multi-column and diagram layout fixtures, independent OCR comparison. Kaggle and original reference NOT RUN.
