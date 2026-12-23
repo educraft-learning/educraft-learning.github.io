@@ -1,0 +1,2 @@
+# First pipeline
+Run `python prototype/extract.py page.png --output curriculum.json` after installing research/requirements-ocr.txt and Tesseract English. Accepts 1–30 images. Outputs source hashes and OCR text marked for review. No semantic inference, cartoons or site generation yet. Full CLI integration NOT RUN; individual OCR operation independently executed successfully. Do not publish private inputs or outputs.
