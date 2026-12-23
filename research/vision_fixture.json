@@ -1,0 +1,19 @@
+{
+  "id": "plant-001",
+  "language": "en",
+  "expected_labels": [
+    "Roots",
+    "Stem",
+    "Leaves"
+  ],
+  "expected_facts": [
+    "Roots absorb water from soil."
+  ],
+  "forbidden_inferences": [
+    "Specific plant species",
+    "Medicinal properties"
+  ],
+  "evaluation": {
+    "required": "All three labels, source-supported fact, valid JSON, no unsupported claims"
+  }
+}
