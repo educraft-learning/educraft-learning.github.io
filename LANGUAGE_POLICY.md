@@ -1,0 +1,3 @@
+# Language policy — English-first
+
+Owner decision: English is the default UI, curriculum input, generated educational content, narration, games and quizzes. Arabic is optional; future languages may be added. Preserve source language unless translation is explicitly requested. Prioritize English benchmarks and golden-reference acceptance; Arabic failures do not block English-only prototype release, but Arabic must pass its own gates before being advertised as supported. Keep language settings separate from content and avoid hardcoded English strings where practical. Future songs and videos follow the same policy. GitHub documentation remains English.
