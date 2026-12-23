@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "status": "draft_from_owner_visual_references",
+  "style": "Original colorful dimensional storybook illustration, expressive friendly faces, readable scientific diagrams",
+  "characters": {
+    "scientist": {
+      "id": "scientist",
+      "features": [
+        "curly brown twin puffs",
+        "yellow star hair clips",
+        "turquoise goggles",
+        "white lab coat",
+        "yellow shirt",
+        "denim overalls"
+      ],
+      "accessory": "gold magnifying glass"
+    },
+    "robot": {
+      "id": "robot",
+      "features": [
+        "floating round body",
+        "white yellow turquoise shell",
+        "cyan friendly digital face"
+      ]
+    }
+  },
+  "rules": [
+    "Preserve character identity, clothing palette and silhouette across scenes",
+    "Do not paste textbook page images into generated lessons",
+    "Generate art separately from typeset educational text",
+    "Scientific diagrams require separate accuracy review",
+    "No child likeness or personal data required",
+    "Reference asset rights and visual consistency must be verified before release"
+  ],
+  "reference_assets_status": "not_recovered",
+  "visual_acceptance": "not_run"
+}
