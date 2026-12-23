@@ -1,0 +1,75 @@
+{
+  "expected": "Roots absorb water from soil.\nLeaves help plants make food.\nFlowers help many plants reproduce.",
+  "rows": [
+    {
+      "variant": "clean",
+      "method": "raw",
+      "actual": "Roots absorb water from soil.\nLeaves help plants make food.\nFlowers help many plants reproduce.",
+      "exact": true,
+      "seconds": 0.179
+    },
+    {
+      "variant": "clean",
+      "method": "contrast_upscale",
+      "actual": "Roots absorb water from soil.\nLeaves help plants make food.\nFlowers help many plants reproduce.",
+      "exact": true,
+      "seconds": 0.16
+    },
+    {
+      "variant": "tilt",
+      "method": "raw",
+      "actual": "Roots absorb water from soil.\nLeaves help plants make food.\nFlowers neip many plants reproduce.",
+      "exact": false,
+      "seconds": 0.171
+    },
+    {
+      "variant": "tilt",
+      "method": "contrast_upscale",
+      "actual": "Roots absorb water from soil.\nLeaves help plants make food.\nFlowers help many plants reproduce.",
+      "exact": true,
+      "seconds": 0.153
+    },
+    {
+      "variant": "blur",
+      "method": "raw",
+      "actual": "Roots absorb water from soil.\nLeaves help plants make food.\nFlowers help many plants reproduce.",
+      "exact": true,
+      "seconds": 0.195
+    },
+    {
+      "variant": "blur",
+      "method": "contrast_upscale",
+      "actual": "Roots absorb water from soil.\nLeaves help plants make food.\nFlowers help many plants reproduce.",
+      "exact": true,
+      "seconds": 0.222
+    },
+    {
+      "variant": "small",
+      "method": "raw",
+      "actual": "Roots absorb water from soil.\nLeaves help plants make food.\nFlowers help many plants reproduce.",
+      "exact": true,
+      "seconds": 0.115
+    },
+    {
+      "variant": "small",
+      "method": "contrast_upscale",
+      "actual": "Roots absorb water from soil.\nLeaves help plants make food.\nFlowers help many plants reproduce.",
+      "exact": true,
+      "seconds": 0.128
+    },
+    {
+      "variant": "faint",
+      "method": "raw",
+      "actual": "Roots absorb water from soil.\nLeaves help plants make food.\nFlowers help many plants reproduce.",
+      "exact": true,
+      "seconds": 0.125
+    },
+    {
+      "variant": "faint",
+      "method": "contrast_upscale",
+      "actual": "Roots absorb water from soil.\nLeaves help plants make food.\nFlowers help many plants reproduce.",
+      "exact": true,
+      "seconds": 0.152
+    }
+  ]
+}
