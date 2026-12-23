@@ -5,3 +5,5 @@
 2026-12-23: EDU-CP002 added acceptance gates, research protocol, candidate model registry, security and contribution policy. Five file writes confirmed by GitHub. No benchmarks or implementation tests run. Reference recovery and license remain pending.
 
 EDU-CP003: OCR smoke script and requirements committed. Equivalent local procedure PASS 3/3 exact English synthetic lines, evidence research/results/ocr-local-smoke.json (Pillow 12.3.0 differs from pinned 11.3.0). Exact pinned run and Kaggle/Colab NOT RUN. Next: degraded and Arabic fixtures, then compare OCR engines. Reference recovery pending.
+
+EDU-CP004: executed local bilingual synthetic OCR robustness benchmark, 18/20 exact, English 10/10, Arabic 8/10; tilt and blur failures. See research/OCR_ROBUST_REPORT.md and results/ocr-robust-local.json. Next preprocessing recovery and PaddleOCR comparison. No real scans or Kaggle run yet.
