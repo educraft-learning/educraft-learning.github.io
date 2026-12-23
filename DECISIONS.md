@@ -8,3 +8,5 @@
 - D006 Owner preference: local/open models, external AI APIs optional; benchmark on Kaggle/Colab.
 - D007 Proposed: static learner sites, Python generation pipeline, no mandatory paid hosting. Validate before adoption.
 - D008 Proposed: future music/video modules consume shared structured knowledge; deferred beyond prototype.
+
+Owner language decision: English-first, Arabic optional, multilingual-ready. See LANGUAGE_POLICY.md. Prioritize English prototype and benchmark work; Arabic support is separately validated and must not delay English release.
