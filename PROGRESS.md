@@ -11,3 +11,5 @@ EDU-CP004: executed local bilingual synthetic OCR robustness benchmark, 18/20 ex
 Owner language decision: English-first, Arabic optional, multilingual-ready. See LANGUAGE_POLICY.md. Prioritize English prototype and benchmark work; Arabic support is separately validated and must not delay English release.
 
 EDU-CP005: executed English preprocessing experiment locally, raw 4/5 exact, enhanced 5/5; one synthetic paragraph only. Evidence research/results/ocr-preprocessing-local.json. Next multi-column and diagram layout fixtures, independent OCR comparison. Kaggle and original reference NOT RUN.
+
+EDU-CP006: local layout smoke test PASS 3/3 assertions on synthetic page; evidence research/results/layout-smoke-local.json. Colored region detection is not semantic diagram segmentation. Next complex layouts and vision model experiment; reference recovery pending.
