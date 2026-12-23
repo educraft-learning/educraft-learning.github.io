@@ -1,0 +1,2 @@
+# CP014 persistence smoke
+Executed local transcriptions of artifact_store.py and project_history.py with synthetic bytes in a temporary directory. Six checks PASS: reopen using a new instance, unchanged save, linked revision history, unchanged art digest after audio update, updated audio retrieval, corruption detection on direct artifact read. Exact committed unittest files and CI NOT RUN. Concurrent writers, crash durability, authorization, browser and real curriculum NOT RUN. Reopen validates manifest bytes but not all referenced artifacts. No merge or paid resources.
