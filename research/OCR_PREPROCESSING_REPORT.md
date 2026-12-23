@@ -1,0 +1,2 @@
+# CP005
+Executed locally: one synthetic English paragraph, five variants, two methods. Raw exact 4/5; autocontrast plus 2x resize exact 5/5. Tilt error recovered. Not a representative curriculum benchmark. No API used. Reproduce with python research/ocr_preprocessing.py. Next: real-layout synthetic fixtures and independent engine comparison. No final selection.
