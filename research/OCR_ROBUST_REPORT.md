@@ -1,0 +1,2 @@
+# EDU-CP004
+Executed locally: 18/20 exact matches; English 10/10, Arabic 8/10. Arabic first line tilt CER 0.1111; blur CER 1.0 (empty). Synthetic single-line fixtures only. Pillow 12.3.0; Tesseract 5.5.0; Arabic shaping RAQM required. Deprecation warning for getdata; no runtime failure. Reproduce with python research/ocr_robust.py. PaddleOCR, real scans, Kaggle and Colab NOT RUN. Next test preprocessing and independent OCR comparator. No final model selection.
