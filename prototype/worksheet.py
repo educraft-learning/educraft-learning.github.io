@@ -1,5 +1,6 @@
 """Structured printable exercises; rendering and semantic review are separate."""
 from copy import deepcopy
+import re
 
 def build_worksheet(lesson: dict, exercises: list[dict], language: str = "en") -> dict:
     if lesson.get("review_status") != "approved":
@@ -22,7 +23,7 @@ def build_worksheet(lesson: dict, exercises: list[dict], language: str = "en") -
         kind = exercise.get("kind")
         answer = exercise.get("answer")
         item = {"number":number,"kind":kind,"prompt":prompt}
-        if kind == "multiple_choice":
+        if kind in {"multiple_choice", "picture_choice"}:
             options = exercise.get("options")
             if not isinstance(options,list) or not 2 <= len(options) <= 6 or any(not isinstance(o,str) or not o.strip() for o in options):
                 raise ValueError("Invalid options")
@@ -30,6 +31,22 @@ def build_worksheet(lesson: dict, exercises: list[dict], language: str = "en") -
                 raise ValueError("Invalid choice answer")
             item["options"] = deepcopy(options)
             answer = options[answer]
+            if kind == "picture_choice":
+                image = exercise.get("image_sha256")
+                if not isinstance(image,str) or not re.fullmatch(r"[0-9a-f]{64}",image):
+                    raise ValueError("Reviewed image digest required")
+                item["image_sha256"] = image
+        elif kind == "matching":
+            left, right = exercise.get("left"), exercise.get("right")
+            if not isinstance(left,list) or not isinstance(right,list) or not 2 <= len(left) == len(right) <= 12:
+                raise ValueError("Invalid matching columns")
+            for column in (left,right):
+                if any(not isinstance(x,str) or not x.strip() for x in column) or len({x.strip().casefold() for x in column}) != len(column):
+                    raise ValueError("Invalid matching labels")
+            if not isinstance(answer,list) or any(type(x) is not int for x in answer) or sorted(answer) != list(range(len(right))):
+                raise ValueError("Matching answers must be a permutation")
+            item.update(left=deepcopy(left),right=deepcopy(right))
+            answer = [{"left":x,"right":right[j]} for x,j in zip(left,answer)]
         elif kind == "true_false":
             if type(answer) is not bool:
                 raise ValueError("Boolean answer required")
