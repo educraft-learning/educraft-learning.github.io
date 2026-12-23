@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "equivalent local smoke procedure, not exact pinned environment or Kaggle execution",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "tesseract": "5.5.0",
+  "pillow": "12.3.0",
+  "pytesseract": "0.3.13",
+  "samples": [
+    {
+      "expected": "Plants need light and water.",
+      "actual": "Plants need light and water.",
+      "cer": 0,
+      "seconds": 0.224
+    },
+    {
+      "expected": "Roots absorb water from soil.",
+      "actual": "Roots absorb water from soil.",
+      "cer": 0,
+      "seconds": 0.117
+    },
+    {
+      "expected": "Leaves help plants make food.",
+      "actual": "Leaves help plants make food.",
+      "cer": 0,
+      "seconds": 0.12
+    }
+  ]
+}
