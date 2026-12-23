@@ -1,0 +1,2 @@
+# CP006
+Local execution PASS 3/3 assertions on one synthetic page; OpenCV 4.13.0. OCR word boxes and a single saturated green rectangle detected. Not semantic layout classification, reading order, or diagram understanding. Monochrome, complex pages and original scans NOT RUN. Run python research/layout_smoke.py with Pillow, pytesseract, numpy, opencv-python-headless, Tesseract English and DejaVu font installed. No API.
