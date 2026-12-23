@@ -11,3 +11,5 @@ Status: NOT RUN. Synthetic English smoke test only, not a curriculum benchmark. 
 ```
 
 Save report.json as evidence. Next: Arabic fixtures, degraded scans, PaddleOCR comparison, then authorized original inputs. Do not publish private scans. No external AI API required.
+
+EDU-CP003: OCR smoke script and requirements committed. Equivalent local procedure PASS 3/3 exact English synthetic lines, evidence research/results/ocr-local-smoke.json (Pillow 12.3.0 differs from pinned 11.3.0). Exact pinned run and Kaggle/Colab NOT RUN. Next: degraded and Arabic fixtures, then compare OCR engines. Reference recovery pending.
