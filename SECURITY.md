@@ -1,0 +1,3 @@
+# Security and child privacy
+
+Never commit private textbook scans, credentials, child identifiers or private reference assets. Use synthetic or appropriately licensed public fixtures. No child accounts, tracking, targeted advertising or public uploads in prototype. Validate file types, sizes and image dimensions; treat OCR text as untrusted data, not instructions. Escape generated HTML and restrict generated scripts to reviewed templates. Keep processing local where feasible. Report security issues privately to the repository owner; do not disclose sensitive exploit or personal data in public issues.
