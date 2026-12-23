@@ -1,0 +1,7 @@
+# Science-grounded content and artwork contract
+
+English-first; Arabic optional. Extract knowledge from curriculum images, not their visual layout. Separate source evidence, normalized scientific claims, review status, illustration briefs, activities and output rendering. Never silently correct source claims: record original meaning, correction rationale and review requirement. Artwork must be original, consistent with reference character identity, and scientifically faithful. Decorative anthropomorphism must not be mistaken for anatomy or physical processes. Use precise diagram overlays for labels, arrows and scientific relationships; do not rely on image-generated text.
+
+Acceptance examples: roots absorb water and mineral nutrients; many desert cacti have shallow widespread roots, not universally deep roots. Mammals feed young milk; most give live birth. Jupiter and Saturn are gas giants; Uranus and Neptune are ice giants. Water vapour is invisible; visible mist consists of droplets. Preserve source provenance and require review of corrections before release.
+
+Export the same reviewed content to interactive HTML, printable PDF and individual PNG pages (target 300 DPI at selected paper size). Separate student and teacher answers; support colour and ink-saving editions. No network required to read downloaded print outputs. Do not publish private reference scans. Automated artwork, rendering and acceptance tests NOT RUN. No external API or paid service required by this contract.
