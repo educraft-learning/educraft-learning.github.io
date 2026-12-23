@@ -10,3 +10,5 @@
 - D008 Proposed: future music/video modules consume shared structured knowledge; deferred beyond prototype.
 
 Owner language decision: English-first, Arabic optional, multilingual-ready. See LANGUAGE_POLICY.md. Prioritize English prototype and benchmark work; Arabic support is separately validated and must not delay English release.
+
+2026-12-23 owner reaffirmation: education and open-source learning are the mission. Adopt DATA_ETHICS_CHARTER.md as a release requirement; transparent contribution consent, no sale of user data, no unrelated exploitation, rights-cleared reuse only. Public code and reproducible learning resources, not private user data. Formal open-source license remains pending selection; no noncommercial restriction implied for downstream open-source users. Next implement consent and feedback gates; implementation and legal review pending.
