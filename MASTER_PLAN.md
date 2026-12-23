@@ -10,3 +10,5 @@ P06 Pilot with 1–5 children; evaluate comprehension, recall, usability and saf
 P07 Public release with approved license and reproducible documentation. Later: songs, videos, multilingual content and community contributions.
 
 No deadline or zero-cost GPU guarantee until measured. No paid services without owner approval.
+
+Owner language decision: English-first, Arabic optional, multilingual-ready. See LANGUAGE_POLICY.md. Prioritize English prototype and benchmark work; Arabic support is separately validated and must not delay English release.
