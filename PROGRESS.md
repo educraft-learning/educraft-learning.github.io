@@ -15,3 +15,5 @@ EDU-CP005: executed English preprocessing experiment locally, raw 4/5 exact, enh
 EDU-CP006: local layout smoke test PASS 3/3 assertions on synthetic page; evidence research/results/layout-smoke-local.json. Colored region detection is not semantic diagram segmentation. Next complex layouts and vision model experiment; reference recovery pending.
 
 CP007 continuation: vision fixture, strict evaluator and runbook prepared. Model inference NOT RUN; transformers absent locally, GPU not confirmed. Verify license and revision, then execute on GPU. Earlier OCR/layout recorded results require independent reproduction before release acceptance.
+
+CP009: locally executed equivalent extract function with synthetic English page; exact text and review flag assertions passed, empty and 31-input rejection passed. Added prototype/test_extract.py (committed test file itself NOT RUN). CLI and valid 30-page batch NOT RUN. Next structured content review and static renderer. Prior benchmarks still require independent reproduction.
