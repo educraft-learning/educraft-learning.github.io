@@ -1,0 +1,167 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "pillow": "12.3.0",
+  "tesseract": "5.5.0",
+  "rows": [
+    {
+      "lang": "eng",
+      "variant": "clean",
+      "expected": "Roots absorb water from soil.",
+      "actual": "Roots absorb water from soil.",
+      "cer": 0,
+      "seconds": 0.172
+    },
+    {
+      "lang": "eng",
+      "variant": "tilt_5",
+      "expected": "Roots absorb water from soil.",
+      "actual": "Roots absorb water from soil.",
+      "cer": 0,
+      "seconds": 0.1031
+    },
+    {
+      "lang": "eng",
+      "variant": "blur_2",
+      "expected": "Roots absorb water from soil.",
+      "actual": "Roots absorb water from soil.",
+      "cer": 0,
+      "seconds": 0.0953
+    },
+    {
+      "lang": "eng",
+      "variant": "low_contrast",
+      "expected": "Roots absorb water from soil.",
+      "actual": "Roots absorb water from soil.",
+      "cer": 0,
+      "seconds": 0.1064
+    },
+    {
+      "lang": "eng",
+      "variant": "noise",
+      "expected": "Roots absorb water from soil.",
+      "actual": "Roots absorb water from soil.",
+      "cer": 0,
+      "seconds": 0.1586
+    },
+    {
+      "lang": "eng",
+      "variant": "clean",
+      "expected": "Leaves help plants make food.",
+      "actual": "Leaves help plants make food.",
+      "cer": 0,
+      "seconds": 0.1108
+    },
+    {
+      "lang": "eng",
+      "variant": "tilt_5",
+      "expected": "Leaves help plants make food.",
+      "actual": "Leaves help plants make food.",
+      "cer": 0,
+      "seconds": 0.1034
+    },
+    {
+      "lang": "eng",
+      "variant": "blur_2",
+      "expected": "Leaves help plants make food.",
+      "actual": "Leaves help plants make food.",
+      "cer": 0,
+      "seconds": 0.0971
+    },
+    {
+      "lang": "eng",
+      "variant": "low_contrast",
+      "expected": "Leaves help plants make food.",
+      "actual": "Leaves help plants make food.",
+      "cer": 0,
+      "seconds": 0.097
+    },
+    {
+      "lang": "eng",
+      "variant": "noise",
+      "expected": "Leaves help plants make food.",
+      "actual": "Leaves help plants make food.",
+      "cer": 0,
+      "seconds": 0.1468
+    },
+    {
+      "lang": "ara",
+      "variant": "clean",
+      "expected": "تمتص الجذور الماء من التربة",
+      "actual": "تمتص الجذور الماء من التربة",
+      "cer": 0,
+      "seconds": 0.0418
+    },
+    {
+      "lang": "ara",
+      "variant": "tilt_5",
+      "expected": "تمتص الجذور الماء من التربة",
+      "actual": "“منص الجذور ألماء من التربة",
+      "cer": 0.1111111111111111,
+      "seconds": 0.0367
+    },
+    {
+      "lang": "ara",
+      "variant": "blur_2",
+      "expected": "تمتص الجذور الماء من التربة",
+      "actual": "",
+      "cer": 1,
+      "seconds": 0.0243
+    },
+    {
+      "lang": "ara",
+      "variant": "low_contrast",
+      "expected": "تمتص الجذور الماء من التربة",
+      "actual": "تمتص الجذور الماء من التربة",
+      "cer": 0,
+      "seconds": 0.0358
+    },
+    {
+      "lang": "ara",
+      "variant": "noise",
+      "expected": "تمتص الجذور الماء من التربة",
+      "actual": "تمتص الجذور الماء من التربة",
+      "cer": 0,
+      "seconds": 0.0879
+    },
+    {
+      "lang": "ara",
+      "variant": "clean",
+      "expected": "تحتاج النباتات إلى الضوء والماء",
+      "actual": "تحتاج النباتات إلى الضوء والماء",
+      "cer": 0,
+      "seconds": 0.0411
+    },
+    {
+      "lang": "ara",
+      "variant": "tilt_5",
+      "expected": "تحتاج النباتات إلى الضوء والماء",
+      "actual": "تحتاج النباتات إلى الضوء والماء",
+      "cer": 0,
+      "seconds": 0.0376
+    },
+    {
+      "lang": "ara",
+      "variant": "blur_2",
+      "expected": "تحتاج النباتات إلى الضوء والماء",
+      "actual": "تحتاج النباتات إلى الضوء والماء",
+      "cer": 0,
+      "seconds": 0.04
+    },
+    {
+      "lang": "ara",
+      "variant": "low_contrast",
+      "expected": "تحتاج النباتات إلى الضوء والماء",
+      "actual": "تحتاج النباتات إلى الضوء والماء",
+      "cer": 0,
+      "seconds": 0.0406
+    },
+    {
+      "lang": "ara",
+      "variant": "noise",
+      "expected": "تحتاج النباتات إلى الضوء والماء",
+      "actual": "تحتاج النباتات إلى الضوء والماء",
+      "cer": 0,
+      "seconds": 0.0968
+    }
+  ]
+}
