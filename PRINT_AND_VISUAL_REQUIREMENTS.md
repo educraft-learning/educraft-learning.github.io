@@ -1,0 +1,7 @@
+# Printable learning and visual reference requirements
+
+Owner input, 2026-12-23. English default, Arabic optional. Eleven curriculum pages supplied privately across six science units; unrelated pharmacy screenshot excluded. Six visual reference uploads include a scientist girl and floating robot, two six-panel illustration sheets, a screenshot and two worksheet examples. Do not publish uploaded images or textbook scans without rights clearance.
+
+Preserve character identity, expressive dimensional cartoon illustration, rich topic-specific backgrounds and bright colours. Treat supplied visuals as golden quality references, not evidence of automated generation. Original site equivalence remains unverified.
+
+Owner requests printable PDF worksheets/exams for children without internet. Use the same reviewed structured curriculum as interactive lessons. Proposed implementation: A4 and US Letter, colour and ink-saving variants, student and separate teacher answer keys, name/class/date blank fields, print and download, offline study booklet. No child data collection. Keep text and questions as real typeset text rather than generated image text. Validate unique numbering, unambiguous answers, scientific accuracy, page overflow, legibility and offline opening. Reference worksheets contain numbering and ambiguous-answer defects; do not reproduce them. No hot stove activity without adult supervision. Prioritize a simple printable renderer over a separate service. Implementation and PDF tests NOT RUN. No paid services authorized.
