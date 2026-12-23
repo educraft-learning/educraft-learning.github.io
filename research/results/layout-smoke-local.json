@@ -1,0 +1,80 @@
+{
+  "words": [
+    {
+      "text": "Parts",
+      "box": [
+        43,
+        48,
+        85,
+        26
+      ]
+    },
+    {
+      "text": "of",
+      "box": [
+        143,
+        47,
+        34,
+        27
+      ]
+    },
+    {
+      "text": "a",
+      "box": [
+        189,
+        54,
+        17,
+        20
+      ]
+    },
+    {
+      "text": "plant",
+      "box": [
+        224,
+        47,
+        88,
+        34
+      ]
+    },
+    {
+      "text": "Roots",
+      "box": [
+        43,
+        158,
+        96,
+        26
+      ]
+    },
+    {
+      "text": "absorb",
+      "box": [
+        154,
+        157,
+        119,
+        27
+      ]
+    },
+    {
+      "text": "water.",
+      "box": [
+        288,
+        158,
+        106,
+        26
+      ]
+    }
+  ],
+  "colored_regions": [
+    [
+      650,
+      200,
+      201,
+      301
+    ]
+  ],
+  "checks": {
+    "title_found": true,
+    "body_found": true,
+    "colored_region_found": true
+  }
+}
