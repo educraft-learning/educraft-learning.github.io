@@ -18,6 +18,18 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y tesseract-ocr tesseract-ocr-eng fonts-dejavu-core
-          python -m pip install Pillow pytesseract
+          python -m pip install Pillow==13.0.0 pytesseract==0.3.13 packaging==26.4
       - name: Run prototype tests
         run: python -m unittest discover -s prototype -p 'test_*.py' -v
+      - name: Build and verify synthetic demo
+        run: |
+          python prototype/demo.py demo.zip
+          python prototype/demo.py demo-repeat.zip
+          cmp demo.zip demo-repeat.zip
+          python -m zipfile -t demo.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: educraft-synthetic-demo
+          path: demo.zip
+          if-no-files-found: error
+          retention-days: 14
