@@ -1,0 +1,1526 @@
+[
+ {
+  "schema": 1,
+  "title": "Plants",
+  "language": "en",
+  "art": "plants",
+  "study_art": "plants",
+  "color": "green",
+  "question": "How does water reach a leaf?",
+  "asker": "khokha",
+  "goal": "Name the roots, stem and leaves, and say what each one does.",
+  "scenes": [
+   {
+    "id": "scene-01",
+    "heading": "Roots",
+    "text": "Look at this thirsty seedling! Under the soil, its roots take in water and minerals. Can you find the roots?",
+    "spot": [
+     49,
+     82
+    ],
+    "audio": "audio/plants/scene-01.mp3"
+   },
+   {
+    "id": "scene-02",
+    "heading": "Stem",
+    "text": "Now follow the water up. The stem is like a straw. It carries water from the roots to the leaves, and it holds the plant up.",
+    "spot": [
+     49,
+     53
+    ],
+    "audio": "audio/plants/scene-02.mp3"
+   },
+   {
+    "id": "scene-03",
+    "heading": "Leaves",
+    "text": "We made it to the top! Green leaves use sunlight, air and water to make food for the plant.",
+    "spot": [
+     29,
+     24
+    ],
+    "audio": "audio/plants/scene-03.mp3"
+   }
+  ],
+  "pairs": [
+   {
+    "term": "Roots",
+    "match": "Take in water"
+   },
+   {
+    "term": "Stem",
+    "match": "Carries water up"
+   },
+   {
+    "term": "Leaves",
+    "match": "Make food using light"
+   },
+   {
+    "term": "Soil",
+    "match": "Where roots grow"
+   }
+  ],
+  "exercises": [
+   {
+    "kind": "multiple_choice",
+    "prompt": "Which part takes in water from the soil?",
+    "options": [
+     "Stem",
+     "Leaves",
+     "Roots"
+    ],
+    "answer": 2,
+    "explanation": "Roots grow in the soil and take in water."
+   },
+   {
+    "kind": "multiple_choice",
+    "prompt": "What would happen first if the stem were cut?",
+    "options": [
+     "The leaves would get no water",
+     "The roots would turn green",
+     "The soil would dry"
+    ],
+    "answer": 0,
+    "explanation": "The stem carries water from the roots to the leaves."
+   },
+   {
+    "kind": "true_false",
+    "prompt": "Leaves need light to make food.",
+    "answer": true,
+    "explanation": "Green leaves use sunlight, air and water to make food."
+   },
+   {
+    "kind": "true_false",
+    "prompt": "The roots of this seedling grow above its leaves.",
+    "answer": false,
+    "explanation": "The roots grow down in the soil."
+   },
+   {
+    "kind": "multiple_choice",
+    "prompt": "You put a plant in a dark cupboard. Why does it get weak?",
+    "options": [
+     "It cannot make enough food",
+     "It drinks too fast",
+     "It has too many roots"
+    ],
+    "answer": 0,
+    "explanation": "Without light, leaves cannot make food."
+   },
+   {
+    "kind": "fill_blank",
+    "prompt": "The stem carries water from the roots to the ______.",
+    "answer": "leaves",
+    "explanation": "Water travels roots, stem, leaves."
+   },
+   {
+    "kind": "fill_blank",
+    "prompt": "Roots take in water and ______.",
+    "answer": "minerals",
+    "explanation": "Minerals are in the soil."
+   }
+  ],
+  "worksheet": {
+   "student": [
+    {
+     "number": 1,
+     "kind": "multiple_choice",
+     "prompt": "Which part takes in water from the soil?",
+     "options": [
+      "Stem",
+      "Leaves",
+      "Roots"
+     ]
+    },
+    {
+     "number": 2,
+     "kind": "multiple_choice",
+     "prompt": "What would happen first if the stem were cut?",
+     "options": [
+      "The leaves would get no water",
+      "The roots would turn green",
+      "The soil would dry"
+     ]
+    },
+    {
+     "number": 3,
+     "kind": "multiple_choice",
+     "prompt": "You put a plant in a dark cupboard. Why does it get weak?",
+     "options": [
+      "It cannot make enough food",
+      "It drinks too fast",
+      "It has too many roots"
+     ]
+    },
+    {
+     "number": 4,
+     "kind": "fill_blank",
+     "prompt": "The stem carries water from the roots to the ______."
+    },
+    {
+     "number": 5,
+     "kind": "fill_blank",
+     "prompt": "Roots take in water and ______."
+    },
+    {
+     "number": 6,
+     "kind": "true_false",
+     "prompt": "Leaves need light to make food."
+    },
+    {
+     "number": 7,
+     "kind": "true_false",
+     "prompt": "The roots of this seedling grow above its leaves."
+    },
+    {
+     "number": 8,
+     "kind": "matching",
+     "prompt": "Draw a line from each word to its clue.",
+     "left": [
+      "Roots",
+      "Stem",
+      "Leaves",
+      "Soil"
+     ],
+     "right": [
+      "Carries water up",
+      "Make food using light",
+      "Where roots grow",
+      "Take in water"
+     ]
+    }
+   ],
+   "teacher_key": [
+    {
+     "number": 1,
+     "answer": "Roots",
+     "claim_index": 0
+    },
+    {
+     "number": 2,
+     "answer": "The leaves would get no water",
+     "claim_index": 1
+    },
+    {
+     "number": 3,
+     "answer": "It cannot make enough food",
+     "claim_index": 2
+    },
+    {
+     "number": 4,
+     "answer": "leaves",
+     "claim_index": 1
+    },
+    {
+     "number": 5,
+     "answer": "minerals",
+     "claim_index": 0
+    },
+    {
+     "number": 6,
+     "answer": true,
+     "claim_index": 2
+    },
+    {
+     "number": 7,
+     "answer": false,
+     "claim_index": 0
+    },
+    {
+     "number": 8,
+     "answer": [
+      {
+       "left": "Roots",
+       "right": "Take in water"
+      },
+      {
+       "left": "Stem",
+       "right": "Carries water up"
+      },
+      {
+       "left": "Leaves",
+       "right": "Make food using light"
+      },
+      {
+       "left": "Soil",
+       "right": "Where roots grow"
+      }
+     ],
+     "claim_index": 0
+    }
+   ]
+  },
+  "educator_notes": [
+   "Try it: stand a white flower in coloured water and look again tomorrow."
+  ],
+  "id": "plants",
+  "origin": "demo"
+ },
+ {
+  "schema": 1,
+  "title": "Animals",
+  "language": "en",
+  "art": "animals",
+  "study_art": "animals2",
+  "color": "orange",
+  "question": "Who lives at the pond?",
+  "asker": "mody",
+  "goal": "Sort animals into mammals, reptiles and amphibians using clues.",
+  "scenes": [
+   {
+    "id": "scene-01",
+    "heading": "Mammals",
+    "text": "Meet our friend the puppy. He is a mammal. Mammals have hair or fur, and baby mammals drink their mother's milk.",
+    "spot": [
+     38,
+     66
+    ],
+    "audio": "audio/animals/scene-01.mp3"
+   },
+   {
+    "id": "scene-02",
+    "heading": "Amphibians",
+    "text": "Listen, a frog! Frogs are amphibians. Baby frogs live in water. Grown-up frogs can live in water and on land.",
+    "spot": [
+     56,
+     78
+    ],
+    "audio": "audio/animals/scene-02.mp3"
+   },
+   {
+    "id": "scene-03",
+    "heading": "Reptiles",
+    "text": "Turtles and lizards are reptiles. Reptiles have dry, scaly skin. Many of them lay eggs on land.",
+    "spot": [
+     92,
+     60
+    ],
+    "audio": "audio/animals/scene-03.mp3"
+   }
+  ],
+  "pairs": [
+   {
+    "term": "Mammals",
+    "match": "Babies drink milk"
+   },
+   {
+    "term": "Amphibians",
+    "match": "Start life in water"
+   },
+   {
+    "term": "Reptiles",
+    "match": "Have dry, scaly skin"
+   }
+  ],
+  "exercises": [
+   {
+    "kind": "multiple_choice",
+    "prompt": "Which clue tells you a puppy is a mammal?",
+    "options": [
+     "It has fur",
+     "It can jump",
+     "It likes water"
+    ],
+    "answer": 0,
+    "explanation": "Mammals have hair or fur."
+   },
+   {
+    "kind": "multiple_choice",
+    "prompt": "Where does a baby frog live?",
+    "options": [
+     "In a nest",
+     "In water",
+     "In a tree"
+    ],
+    "answer": 1,
+    "explanation": "Baby frogs, called tadpoles, live in water."
+   },
+   {
+    "kind": "true_false",
+    "prompt": "A lizard has dry, scaly skin.",
+    "answer": true,
+    "explanation": "Lizards are reptiles, and reptiles have dry, scaly skin."
+   },
+   {
+    "kind": "true_false",
+    "prompt": "A frog is a mammal.",
+    "answer": false,
+    "explanation": "A frog is an amphibian."
+   },
+   {
+    "kind": "multiple_choice",
+    "prompt": "An animal has scales and lays eggs on land. What could it be?",
+    "options": [
+     "A turtle",
+     "A puppy",
+     "A cat"
+    ],
+    "answer": 0,
+    "explanation": "Those are clues for a reptile, such as a turtle."
+   },
+   {
+    "kind": "fill_blank",
+    "prompt": "Baby mammals drink their mother's ______.",
+    "answer": "milk",
+    "explanation": "All mammal mothers make milk."
+   },
+   {
+    "kind": "fill_blank",
+    "prompt": "Frogs are ______.",
+    "answer": "amphibians",
+    "explanation": "Amphibians live in water and on land."
+   }
+  ],
+  "worksheet": {
+   "student": [
+    {
+     "number": 1,
+     "kind": "multiple_choice",
+     "prompt": "Which clue tells you a puppy is a mammal?",
+     "options": [
+      "It has fur",
+      "It can jump",
+      "It likes water"
+     ]
+    },
+    {
+     "number": 2,
+     "kind": "multiple_choice",
+     "prompt": "Where does a baby frog live?",
+     "options": [
+      "In a nest",
+      "In water",
+      "In a tree"
+     ]
+    },
+    {
+     "number": 3,
+     "kind": "multiple_choice",
+     "prompt": "An animal has scales and lays eggs on land. What could it be?",
+     "options": [
+      "A turtle",
+      "A puppy",
+      "A cat"
+     ]
+    },
+    {
+     "number": 4,
+     "kind": "fill_blank",
+     "prompt": "Baby mammals drink their mother's ______."
+    },
+    {
+     "number": 5,
+     "kind": "fill_blank",
+     "prompt": "Frogs are ______."
+    },
+    {
+     "number": 6,
+     "kind": "true_false",
+     "prompt": "A lizard has dry, scaly skin."
+    },
+    {
+     "number": 7,
+     "kind": "true_false",
+     "prompt": "A frog is a mammal."
+    },
+    {
+     "number": 8,
+     "kind": "matching",
+     "prompt": "Draw a line from each word to its clue.",
+     "left": [
+      "Mammals",
+      "Amphibians",
+      "Reptiles"
+     ],
+     "right": [
+      "Start life in water",
+      "Have dry, scaly skin",
+      "Babies drink milk"
+     ]
+    }
+   ],
+   "teacher_key": [
+    {
+     "number": 1,
+     "answer": "It has fur",
+     "claim_index": 0
+    },
+    {
+     "number": 2,
+     "answer": "In water",
+     "claim_index": 1
+    },
+    {
+     "number": 3,
+     "answer": "A turtle",
+     "claim_index": 2
+    },
+    {
+     "number": 4,
+     "answer": "milk",
+     "claim_index": 0
+    },
+    {
+     "number": 5,
+     "answer": "amphibians",
+     "claim_index": 1
+    },
+    {
+     "number": 6,
+     "answer": true,
+     "claim_index": 2
+    },
+    {
+     "number": 7,
+     "answer": false,
+     "claim_index": 1
+    },
+    {
+     "number": 8,
+     "answer": [
+      {
+       "left": "Mammals",
+       "right": "Babies drink milk"
+      },
+      {
+       "left": "Amphibians",
+       "right": "Start life in water"
+      },
+      {
+       "left": "Reptiles",
+       "right": "Have dry, scaly skin"
+      }
+     ],
+     "claim_index": 0
+    }
+   ]
+  },
+  "educator_notes": [
+   "Whales and dolphins are mammals with very little hair.",
+   "Some snakes and lizards give birth instead of laying eggs."
+  ],
+  "id": "animals",
+  "origin": "demo"
+ },
+ {
+  "schema": 1,
+  "title": "Outer Space",
+  "language": "en",
+  "art": "space",
+  "study_art": "space",
+  "color": "purple",
+  "question": "What makes Saturn sparkle?",
+  "asker": "younes",
+  "goal": "Describe Saturn and tell a planet from a star.",
+  "scenes": [
+   {
+    "id": "scene-01",
+    "heading": "Saturn",
+    "text": "Look through my telescope! Saturn is a giant planet made mostly of gas. Its golden stripes are bands of cloud.",
+    "spot": [
+     52,
+     72
+    ],
+    "audio": "audio/space/scene-01.mp3"
+   },
+   {
+    "id": "scene-02",
+    "heading": "Rings",
+    "text": "Those bright rings are made of pieces of ice and rock. The ice shines when sunlight hits it.",
+    "spot": [
+     88,
+     24
+    ],
+    "audio": "audio/space/scene-02.mp3"
+   },
+   {
+    "id": "scene-03",
+    "heading": "Planets",
+    "text": "Saturn is one of eight planets. Every planet travels around the Sun on a path called an orbit.",
+    "spot": [
+     90,
+     68
+    ],
+    "audio": "audio/space/scene-03.mp3"
+   }
+  ],
+  "pairs": [
+   {
+    "term": "Rings",
+    "match": "Pieces of ice and rock"
+   },
+   {
+    "term": "Orbit",
+    "match": "A path around the Sun"
+   },
+   {
+    "term": "Saturn",
+    "match": "A giant planet of gas"
+   },
+   {
+    "term": "Stripes",
+    "match": "Bands of cloud"
+   }
+  ],
+  "exercises": [
+   {
+    "kind": "multiple_choice",
+    "prompt": "What are Saturn's rings made of?",
+    "options": [
+     "Ice and rock",
+     "Gold",
+     "Clouds"
+    ],
+    "answer": 0,
+    "explanation": "The rings are pieces of ice and rock."
+   },
+   {
+    "kind": "multiple_choice",
+    "prompt": "Why do the rings look bright?",
+    "options": [
+     "They are on fire",
+     "Ice shines in sunlight",
+     "They are lamps"
+    ],
+    "answer": 1,
+    "explanation": "The ice sends sunlight back to our eyes."
+   },
+   {
+    "kind": "true_false",
+    "prompt": "Planets travel around the Sun.",
+    "answer": true,
+    "explanation": "Each planet has its own orbit."
+   },
+   {
+    "kind": "true_false",
+    "prompt": "You could stand on Saturn's hard ground.",
+    "answer": false,
+    "explanation": "Saturn is mostly gas, with no hard ground to stand on."
+   },
+   {
+    "kind": "multiple_choice",
+    "prompt": "How many planets travel around our Sun?",
+    "options": [
+     "Five",
+     "Eight",
+     "Twenty"
+    ],
+    "answer": 1,
+    "explanation": "There are eight planets."
+   },
+   {
+    "kind": "fill_blank",
+    "prompt": "The path of a planet is called an ______.",
+    "answer": "orbit",
+    "explanation": "An orbit is a path around the Sun."
+   },
+   {
+    "kind": "fill_blank",
+    "prompt": "Saturn is made mostly of ______.",
+    "answer": "gas",
+    "explanation": "Saturn is a gas giant."
+   }
+  ],
+  "worksheet": {
+   "student": [
+    {
+     "number": 1,
+     "kind": "multiple_choice",
+     "prompt": "What are Saturn's rings made of?",
+     "options": [
+      "Ice and rock",
+      "Gold",
+      "Clouds"
+     ]
+    },
+    {
+     "number": 2,
+     "kind": "multiple_choice",
+     "prompt": "Why do the rings look bright?",
+     "options": [
+      "They are on fire",
+      "Ice shines in sunlight",
+      "They are lamps"
+     ]
+    },
+    {
+     "number": 3,
+     "kind": "multiple_choice",
+     "prompt": "How many planets travel around our Sun?",
+     "options": [
+      "Five",
+      "Eight",
+      "Twenty"
+     ]
+    },
+    {
+     "number": 4,
+     "kind": "fill_blank",
+     "prompt": "The path of a planet is called an ______."
+    },
+    {
+     "number": 5,
+     "kind": "fill_blank",
+     "prompt": "Saturn is made mostly of ______."
+    },
+    {
+     "number": 6,
+     "kind": "true_false",
+     "prompt": "Planets travel around the Sun."
+    },
+    {
+     "number": 7,
+     "kind": "true_false",
+     "prompt": "You could stand on Saturn's hard ground."
+    },
+    {
+     "number": 8,
+     "kind": "matching",
+     "prompt": "Draw a line from each word to its clue.",
+     "left": [
+      "Rings",
+      "Orbit",
+      "Saturn",
+      "Stripes"
+     ],
+     "right": [
+      "A path around the Sun",
+      "A giant planet of gas",
+      "Bands of cloud",
+      "Pieces of ice and rock"
+     ]
+    }
+   ],
+   "teacher_key": [
+    {
+     "number": 1,
+     "answer": "Ice and rock",
+     "claim_index": 1
+    },
+    {
+     "number": 2,
+     "answer": "Ice shines in sunlight",
+     "claim_index": 1
+    },
+    {
+     "number": 3,
+     "answer": "Eight",
+     "claim_index": 2
+    },
+    {
+     "number": 4,
+     "answer": "orbit",
+     "claim_index": 2
+    },
+    {
+     "number": 5,
+     "answer": "gas",
+     "claim_index": 0
+    },
+    {
+     "number": 6,
+     "answer": true,
+     "claim_index": 2
+    },
+    {
+     "number": 7,
+     "answer": false,
+     "claim_index": 0
+    },
+    {
+     "number": 8,
+     "answer": [
+      {
+       "left": "Rings",
+       "right": "Pieces of ice and rock"
+      },
+      {
+       "left": "Orbit",
+       "right": "A path around the Sun"
+      },
+      {
+       "left": "Saturn",
+       "right": "A giant planet of gas"
+      },
+      {
+       "left": "Stripes",
+       "right": "Bands of cloud"
+      }
+     ],
+     "claim_index": 0
+    }
+   ]
+  },
+  "educator_notes": [
+   "The cartoon colours are brighter than a real photo of Saturn."
+  ],
+  "id": "space",
+  "origin": "demo"
+ },
+ {
+  "schema": 1,
+  "title": "My Body",
+  "language": "en",
+  "art": "body",
+  "study_art": "body",
+  "color": "pink",
+  "question": "What works inside you all day?",
+  "asker": "anous",
+  "goal": "Say what the heart and lungs do and how to look after them.",
+  "scenes": [
+   {
+    "id": "scene-01",
+    "heading": "Heart",
+    "text": "Put your hand on your chest. Can you feel it? Your heart is a strong muscle. It pumps blood all around your body.",
+    "spot": [
+     24,
+     72
+    ],
+    "audio": "audio/body/scene-01.mp3"
+   },
+   {
+    "id": "scene-02",
+    "heading": "Lungs",
+    "text": "Take a big breath. Your two lungs fill with air. They pass oxygen from the air into your blood.",
+    "spot": [
+     72,
+     74
+    ],
+    "audio": "audio/body/scene-02.mp3"
+   },
+   {
+    "id": "scene-03",
+    "heading": "Keep moving",
+    "text": "When you run and play, your heart beats faster. Moving every day helps your heart and lungs stay strong.",
+    "spot": [
+     41,
+     92
+    ],
+    "audio": "audio/body/scene-03.mp3"
+   }
+  ],
+  "pairs": [
+   {
+    "term": "Heart",
+    "match": "Pumps blood"
+   },
+   {
+    "term": "Lungs",
+    "match": "Fill with air"
+   },
+   {
+    "term": "Oxygen",
+    "match": "A gas your body needs"
+   },
+   {
+    "term": "Running",
+    "match": "Makes your heart beat faster"
+   }
+  ],
+  "exercises": [
+   {
+    "kind": "multiple_choice",
+    "prompt": "What does your heart do?",
+    "options": [
+     "Pumps blood",
+     "Makes food",
+     "Fills with air"
+    ],
+    "answer": 0,
+    "explanation": "The heart pumps blood all around the body."
+   },
+   {
+    "kind": "multiple_choice",
+    "prompt": "Which part fills with air?",
+    "options": [
+     "Heart",
+     "Lungs",
+     "Hands"
+    ],
+    "answer": 1,
+    "explanation": "Your lungs fill with air when you breathe in."
+   },
+   {
+    "kind": "true_false",
+    "prompt": "Your heart beats faster when you run.",
+    "answer": true,
+    "explanation": "Moving muscles need more blood."
+   },
+   {
+    "kind": "true_false",
+    "prompt": "You have only one lung.",
+    "answer": false,
+    "explanation": "Most people have two lungs."
+   },
+   {
+    "kind": "multiple_choice",
+    "prompt": "Which one helps your heart stay strong?",
+    "options": [
+     "Sitting all day",
+     "Playing outside",
+     "Staying up late"
+    ],
+    "answer": 1,
+    "explanation": "Moving every day helps your heart."
+   },
+   {
+    "kind": "fill_blank",
+    "prompt": "The heart is a strong ______.",
+    "answer": "muscle",
+    "explanation": "It squeezes to push blood."
+   },
+   {
+    "kind": "fill_blank",
+    "prompt": "Lungs pass ______ from the air into your blood.",
+    "answer": "oxygen",
+    "explanation": "Your body needs oxygen."
+   }
+  ],
+  "worksheet": {
+   "student": [
+    {
+     "number": 1,
+     "kind": "multiple_choice",
+     "prompt": "What does your heart do?",
+     "options": [
+      "Pumps blood",
+      "Makes food",
+      "Fills with air"
+     ]
+    },
+    {
+     "number": 2,
+     "kind": "multiple_choice",
+     "prompt": "Which part fills with air?",
+     "options": [
+      "Heart",
+      "Lungs",
+      "Hands"
+     ]
+    },
+    {
+     "number": 3,
+     "kind": "multiple_choice",
+     "prompt": "Which one helps your heart stay strong?",
+     "options": [
+      "Sitting all day",
+      "Playing outside",
+      "Staying up late"
+     ]
+    },
+    {
+     "number": 4,
+     "kind": "fill_blank",
+     "prompt": "The heart is a strong ______."
+    },
+    {
+     "number": 5,
+     "kind": "fill_blank",
+     "prompt": "Lungs pass ______ from the air into your blood."
+    },
+    {
+     "number": 6,
+     "kind": "true_false",
+     "prompt": "Your heart beats faster when you run."
+    },
+    {
+     "number": 7,
+     "kind": "true_false",
+     "prompt": "You have only one lung."
+    },
+    {
+     "number": 8,
+     "kind": "matching",
+     "prompt": "Draw a line from each word to its clue.",
+     "left": [
+      "Heart",
+      "Lungs",
+      "Oxygen",
+      "Running"
+     ],
+     "right": [
+      "Fill with air",
+      "A gas your body needs",
+      "Makes your heart beat faster",
+      "Pumps blood"
+     ]
+    }
+   ],
+   "teacher_key": [
+    {
+     "number": 1,
+     "answer": "Pumps blood",
+     "claim_index": 0
+    },
+    {
+     "number": 2,
+     "answer": "Lungs",
+     "claim_index": 1
+    },
+    {
+     "number": 3,
+     "answer": "Playing outside",
+     "claim_index": 2
+    },
+    {
+     "number": 4,
+     "answer": "muscle",
+     "claim_index": 0
+    },
+    {
+     "number": 5,
+     "answer": "oxygen",
+     "claim_index": 1
+    },
+    {
+     "number": 6,
+     "answer": true,
+     "claim_index": 2
+    },
+    {
+     "number": 7,
+     "answer": false,
+     "claim_index": 1
+    },
+    {
+     "number": 8,
+     "answer": [
+      {
+       "left": "Heart",
+       "right": "Pumps blood"
+      },
+      {
+       "left": "Lungs",
+       "right": "Fill with air"
+      },
+      {
+       "left": "Oxygen",
+       "right": "A gas your body needs"
+      },
+      {
+       "left": "Running",
+       "right": "Makes your heart beat faster"
+      }
+     ],
+     "claim_index": 0
+    }
+   ]
+  },
+  "educator_notes": [
+   "Try it: count heartbeats for 30 seconds before and after ten jumps. Let any child who should not exercise count instead."
+  ],
+  "id": "body",
+  "origin": "demo"
+ },
+ {
+  "schema": 1,
+  "title": "Day and Night",
+  "language": "en",
+  "art": "earth",
+  "study_art": "earth",
+  "color": "blue",
+  "question": "Where does the Sun go at night?",
+  "asker": "yoma",
+  "goal": "Explain day and night using the turning Earth.",
+  "scenes": [
+   {
+    "id": "scene-01",
+    "heading": "The Sun",
+    "text": "The Sun does not go away at night. It is a star that gives us light and heat, and it is always shining.",
+    "spot": [
+     20,
+     50
+    ],
+    "audio": "audio/day-and-night/scene-01.mp3"
+   },
+   {
+    "id": "scene-02",
+    "heading": "Earth turns",
+    "text": "Our Earth spins like a slow top. One full turn takes one day. The side facing the Sun has daytime.",
+    "spot": [
+     52,
+     74
+    ],
+    "audio": "audio/day-and-night/scene-02.mp3"
+   },
+   {
+    "id": "scene-03",
+    "heading": "The Moon",
+    "text": "The other side is dark, so it has night. We may see the Moon there. It has no light of its own. It reflects sunlight.",
+    "spot": [
+     87,
+     54
+    ],
+    "audio": "audio/day-and-night/scene-03.mp3"
+   }
+  ],
+  "pairs": [
+   {
+    "term": "Sun",
+    "match": "A star that gives light"
+   },
+   {
+    "term": "One full turn",
+    "match": "One day"
+   },
+   {
+    "term": "Moon",
+    "match": "Reflects sunlight"
+   },
+   {
+    "term": "Night",
+    "match": "Our side faces away"
+   }
+  ],
+  "exercises": [
+   {
+    "kind": "multiple_choice",
+    "prompt": "What makes day and night?",
+    "options": [
+     "Earth spins",
+     "The Sun switches off",
+     "Clouds cover the Sun"
+    ],
+    "answer": 0,
+    "explanation": "As Earth spins, our side faces the Sun and then turns away."
+   },
+   {
+    "kind": "multiple_choice",
+    "prompt": "Why does the Moon shine?",
+    "options": [
+     "It is on fire",
+     "It reflects sunlight",
+     "It is a star"
+    ],
+    "answer": 1,
+    "explanation": "The Moon has no light of its own."
+   },
+   {
+    "kind": "true_false",
+    "prompt": "The Sun is still shining when it is night for you.",
+    "answer": true,
+    "explanation": "Your side of Earth is just facing away."
+   },
+   {
+    "kind": "true_false",
+    "prompt": "Earth takes one year to spin around once.",
+    "answer": false,
+    "explanation": "One spin takes one day."
+   },
+   {
+    "kind": "multiple_choice",
+    "prompt": "It is daytime for you. What is it on the other side of Earth?",
+    "options": [
+     "Night",
+     "Daytime too",
+     "Always summer"
+    ],
+    "answer": 0,
+    "explanation": "The other side faces away from the Sun."
+   },
+   {
+    "kind": "fill_blank",
+    "prompt": "One full turn of Earth takes one ______.",
+    "answer": "day",
+    "explanation": "That is about 24 hours."
+   },
+   {
+    "kind": "fill_blank",
+    "prompt": "The Moon ______ light from the Sun.",
+    "answer": "reflects",
+    "explanation": "It works a little like a mirror."
+   }
+  ],
+  "worksheet": {
+   "student": [
+    {
+     "number": 1,
+     "kind": "multiple_choice",
+     "prompt": "What makes day and night?",
+     "options": [
+      "Earth spins",
+      "The Sun switches off",
+      "Clouds cover the Sun"
+     ]
+    },
+    {
+     "number": 2,
+     "kind": "multiple_choice",
+     "prompt": "Why does the Moon shine?",
+     "options": [
+      "It is on fire",
+      "It reflects sunlight",
+      "It is a star"
+     ]
+    },
+    {
+     "number": 3,
+     "kind": "multiple_choice",
+     "prompt": "It is daytime for you. What is it on the other side of Earth?",
+     "options": [
+      "Night",
+      "Daytime too",
+      "Always summer"
+     ]
+    },
+    {
+     "number": 4,
+     "kind": "fill_blank",
+     "prompt": "One full turn of Earth takes one ______."
+    },
+    {
+     "number": 5,
+     "kind": "fill_blank",
+     "prompt": "The Moon ______ light from the Sun."
+    },
+    {
+     "number": 6,
+     "kind": "true_false",
+     "prompt": "The Sun is still shining when it is night for you."
+    },
+    {
+     "number": 7,
+     "kind": "true_false",
+     "prompt": "Earth takes one year to spin around once."
+    },
+    {
+     "number": 8,
+     "kind": "matching",
+     "prompt": "Draw a line from each word to its clue.",
+     "left": [
+      "Sun",
+      "One full turn",
+      "Moon",
+      "Night"
+     ],
+     "right": [
+      "One day",
+      "Reflects sunlight",
+      "Our side faces away",
+      "A star that gives light"
+     ]
+    }
+   ],
+   "teacher_key": [
+    {
+     "number": 1,
+     "answer": "Earth spins",
+     "claim_index": 1
+    },
+    {
+     "number": 2,
+     "answer": "It reflects sunlight",
+     "claim_index": 2
+    },
+    {
+     "number": 3,
+     "answer": "Night",
+     "claim_index": 1
+    },
+    {
+     "number": 4,
+     "answer": "day",
+     "claim_index": 1
+    },
+    {
+     "number": 5,
+     "answer": "reflects",
+     "claim_index": 2
+    },
+    {
+     "number": 6,
+     "answer": true,
+     "claim_index": 0
+    },
+    {
+     "number": 7,
+     "answer": false,
+     "claim_index": 1
+    },
+    {
+     "number": 8,
+     "answer": [
+      {
+       "left": "Sun",
+       "right": "A star that gives light"
+      },
+      {
+       "left": "One full turn",
+       "right": "One day"
+      },
+      {
+       "left": "Moon",
+       "right": "Reflects sunlight"
+      },
+      {
+       "left": "Night",
+       "right": "Our side faces away"
+      }
+     ],
+     "claim_index": 0
+    }
+   ]
+  },
+  "educator_notes": [
+   "The picture is not to scale: the Sun is far bigger and much farther away.",
+   "Never let children look straight at the Sun.",
+   "The Moon can also be seen in the daytime."
+  ],
+  "id": "day-and-night",
+  "origin": "demo"
+ },
+ {
+  "schema": 1,
+  "title": "Solid, Liquid, Gas",
+  "language": "en",
+  "art": "states",
+  "study_art": "states",
+  "color": "blue",
+  "question": "How can water change its shape?",
+  "asker": "yaso",
+  "goal": "Name three states of water and what makes it change.",
+  "scenes": [
+   {
+    "id": "scene-01",
+    "heading": "Solid",
+    "text": "This ice cube is a solid. A solid keeps its own shape, even when you move it to another cup.",
+    "spot": [
+     21,
+     80
+    ],
+    "audio": "audio/states-of-matter/scene-01.mp3"
+   },
+   {
+    "id": "scene-02",
+    "heading": "Liquid",
+    "text": "When ice gets warm, it melts into water. Water is a liquid. It flows, and it takes the shape of its cup.",
+    "spot": [
+     48,
+     80
+    ],
+    "audio": "audio/states-of-matter/scene-02.mp3"
+   },
+   {
+    "id": "scene-03",
+    "heading": "Gas",
+    "text": "When water gets hot, it can turn into a gas called water vapour. You cannot see it, and it spreads out in the air.",
+    "spot": [
+     88,
+     62
+    ],
+    "audio": "audio/states-of-matter/scene-03.mp3"
+   }
+  ],
+  "pairs": [
+   {
+    "term": "Solid",
+    "match": "Keeps its own shape"
+   },
+   {
+    "term": "Liquid",
+    "match": "Takes the shape of its cup"
+   },
+   {
+    "term": "Gas",
+    "match": "Spreads out in the air"
+   },
+   {
+    "term": "Melt",
+    "match": "Change from ice to water"
+   }
+  ],
+  "exercises": [
+   {
+    "kind": "multiple_choice",
+    "prompt": "Which one is a solid?",
+    "options": [
+     "Juice",
+     "A pencil",
+     "Air"
+    ],
+    "answer": 1,
+    "explanation": "A pencil keeps its own shape."
+   },
+   {
+    "kind": "multiple_choice",
+    "prompt": "You leave an ice cube in the sunshine. What happens?",
+    "options": [
+     "It melts",
+     "It gets bigger",
+     "Nothing"
+    ],
+    "answer": 0,
+    "explanation": "Heat turns ice into water."
+   },
+   {
+    "kind": "true_false",
+    "prompt": "Water takes the shape of its cup.",
+    "answer": true,
+    "explanation": "Water is a liquid."
+   },
+   {
+    "kind": "true_false",
+    "prompt": "Water vapour is a solid.",
+    "answer": false,
+    "explanation": "Water vapour is a gas."
+   },
+   {
+    "kind": "multiple_choice",
+    "prompt": "You pour juice from a tall cup into a wide bowl. What changes?",
+    "options": [
+     "Its shape",
+     "Its taste",
+     "Its colour"
+    ],
+    "answer": 0,
+    "explanation": "A liquid takes the shape of what it is in."
+   },
+   {
+    "kind": "fill_blank",
+    "prompt": "Ice ______ when it gets warm.",
+    "answer": "melts",
+    "explanation": "Melting changes a solid into a liquid."
+   },
+   {
+    "kind": "fill_blank",
+    "prompt": "A solid keeps its own ______.",
+    "answer": "shape",
+    "explanation": "It does not flow."
+   }
+  ],
+  "worksheet": {
+   "student": [
+    {
+     "number": 1,
+     "kind": "multiple_choice",
+     "prompt": "Which one is a solid?",
+     "options": [
+      "Juice",
+      "A pencil",
+      "Air"
+     ]
+    },
+    {
+     "number": 2,
+     "kind": "multiple_choice",
+     "prompt": "You leave an ice cube in the sunshine. What happens?",
+     "options": [
+      "It melts",
+      "It gets bigger",
+      "Nothing"
+     ]
+    },
+    {
+     "number": 3,
+     "kind": "multiple_choice",
+     "prompt": "You pour juice from a tall cup into a wide bowl. What changes?",
+     "options": [
+      "Its shape",
+      "Its taste",
+      "Its colour"
+     ]
+    },
+    {
+     "number": 4,
+     "kind": "fill_blank",
+     "prompt": "Ice ______ when it gets warm."
+    },
+    {
+     "number": 5,
+     "kind": "fill_blank",
+     "prompt": "A solid keeps its own ______."
+    },
+    {
+     "number": 6,
+     "kind": "true_false",
+     "prompt": "Water takes the shape of its cup."
+    },
+    {
+     "number": 7,
+     "kind": "true_false",
+     "prompt": "Water vapour is a solid."
+    },
+    {
+     "number": 8,
+     "kind": "matching",
+     "prompt": "Draw a line from each word to its clue.",
+     "left": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "Melt"
+     ],
+     "right": [
+      "Takes the shape of its cup",
+      "Spreads out in the air",
+      "Change from ice to water",
+      "Keeps its own shape"
+     ]
+    }
+   ],
+   "teacher_key": [
+    {
+     "number": 1,
+     "answer": "A pencil",
+     "claim_index": 0
+    },
+    {
+     "number": 2,
+     "answer": "It melts",
+     "claim_index": 1
+    },
+    {
+     "number": 3,
+     "answer": "Its shape",
+     "claim_index": 1
+    },
+    {
+     "number": 4,
+     "answer": "melts",
+     "claim_index": 1
+    },
+    {
+     "number": 5,
+     "answer": "shape",
+     "claim_index": 0
+    },
+    {
+     "number": 6,
+     "answer": true,
+     "claim_index": 1
+    },
+    {
+     "number": 7,
+     "answer": false,
+     "claim_index": 2
+    },
+    {
+     "number": 8,
+     "answer": [
+      {
+       "left": "Solid",
+       "right": "Keeps its own shape"
+      },
+      {
+       "left": "Liquid",
+       "right": "Takes the shape of its cup"
+      },
+      {
+       "left": "Gas",
+       "right": "Spreads out in the air"
+      },
+      {
+       "left": "Melt",
+       "right": "Change from ice to water"
+      }
+     ],
+     "claim_index": 0
+    }
+   ]
+  },
+  "educator_notes": [
+   "The cloud you see above a kettle is tiny water drops. Water vapour itself is invisible.",
+   "Only an adult should heat water."
+  ],
+  "id": "states-of-matter",
+  "origin": "demo"
+ }
+]

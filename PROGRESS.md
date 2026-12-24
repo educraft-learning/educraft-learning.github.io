@@ -23,3 +23,5 @@ CP011: content record builder added; local execution passed six assertions/check
 CP012–013 (prototype/artifact-memory): local content-addressed store, linked manifests, persistent project pointers and selective updates implemented. Test files written; execution NOT RUN. Single-writer prototype only; concurrency, crash durability, access controls, hosted links and UI not implemented. No merge. Next run tests and review before integrating content engine.
 
 CP065 (branch claude/shosho-voice-and-photo-reading, 2026-12-24): Shosho narrator, local photo reading and module contract fixes. Read research/CP065_HANDOFF.md first. It supersedes the older "tests NOT RUN" notes above. Website, print layout and pipeline.py untouched, to avoid conflicts with unpushed Codex work.
+
+CP066 (2026-12-24): working app in `app/`, from page photos to an offline lesson. Read research/CP066_HANDOFF.md first.

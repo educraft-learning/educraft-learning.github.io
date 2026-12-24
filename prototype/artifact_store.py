@@ -1,6 +1,8 @@
 """Local immutable artifact storage; no cross-user sharing."""
 import hashlib
 import json
+import os
+import tempfile
 from pathlib import Path
 
 class ArtifactStore:
@@ -14,7 +16,10 @@ class ArtifactStore:
         if path.exists():
             self.get(digest)
         else:
-            path.write_bytes(data)
+            handle, name = tempfile.mkstemp(dir=self.root)
+            with os.fdopen(handle, 'wb') as out:
+                out.write(data)
+            os.replace(name, path)
         return digest
 
     def get(self, digest):

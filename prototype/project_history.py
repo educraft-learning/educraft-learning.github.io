@@ -45,3 +45,30 @@ class ProjectHistory:
             if os.path.exists(tmp):
                 os.unlink(tmp)
         return revision
+
+    def projects(self):
+        return sorted(p.name for p in self.index.iterdir() if re.fullmatch(r'[a-zA-Z0-9_-]{1,80}', p.name))
+
+    def revisions(self, project):
+        """Newest first."""
+        found, revision = [], self.current(project)
+        while revision:
+            found.append(revision)
+            revision = json.loads(self.store.get(revision))['previous']
+        return found
+
+    def delete(self, project):
+        """Remove a project and every artifact that no other project still uses."""
+        def used(name):
+            keep = set()
+            for revision in self.revisions(name):
+                keep |= {revision, *json.loads(self.store.get(revision))['components'].values()}
+            return keep
+        doomed = used(project)
+        for other in self.projects():
+            if other != project:
+                doomed -= used(other)
+        self._path(project).unlink()
+        for digest in doomed:
+            (self.store.root / digest).unlink(missing_ok=True)
+        return len(doomed)

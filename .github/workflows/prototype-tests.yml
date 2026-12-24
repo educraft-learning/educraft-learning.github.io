@@ -21,6 +21,7 @@ jobs:
           espeak-ng --version
           espeak-ng --voices=ar
           python -m pip install Pillow==13.0.0 pytesseract==0.3.13 packaging==26.4
+          python -m pip install -r research/requirements-local-ai.txt
       - name: Run prototype tests
         run: python -m unittest discover -s prototype -p 'test_*.py' -v
       - name: Build and verify synthetic demo
@@ -29,6 +30,8 @@ jobs:
           python prototype/demo.py demo-repeat.zip
           cmp demo.zip demo-repeat.zip
           python -m zipfile -t demo.zip
+      - name: Build the learner site
+        run: python -m app export site-out --demos-only
       - uses: actions/upload-artifact@v4
         with:
           name: educraft-synthetic-demo

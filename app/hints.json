@@ -1,0 +1,10 @@
+[
+  {"all": ["cactus", "root", "deep"], "note": "Many cacti have shallow, widespread roots rather than deep ones. Check with your curriculum office before teaching this as a general rule.", "source": "https://www.desertmuseum.org/books/cacti.html"},
+  {"all": ["uranus", "gas"], "note": "Uranus and Neptune are now usually called ice giants, not gas giants.", "source": "https://science.nasa.gov/solar-system/ice-giants/examining-ice-giants-with-nasas-webb-telescope/"},
+  {"all": ["mammals", "give birth"], "note": "Most mammals give birth, but a few, such as the platypus, lay eggs.", "source": ""},
+  {"all": ["reptiles", "lay eggs"], "note": "Many reptiles lay eggs, but some snakes and lizards give birth.", "source": ""},
+  {"all": ["plants", "all have", "roots"], "note": "Mosses are plants without true roots, stems or leaves.", "source": ""},
+  {"all": ["glasses of water"], "note": "How much a child should drink depends on age, activity and weather. Ask a health source before giving a fixed number.", "source": ""},
+  {"all": ["stove"], "note": "Safety: only an adult should use the stove.", "source": ""},
+  {"all": ["boil"], "note": "Safety: boiling water needs an adult.", "source": ""}
+]
