@@ -25,16 +25,12 @@ Photos are never stored.
 
 ## Putting the learner site online
 
-The site gets its own address on Cloudflare Pages, connected to this repository. It must not use GitHub Pages:
-the owner's account would place it under his portfolio domain, which he does not want.
+The site is published by GitHub Pages from the `educraft-learning` organization, at
+`https://educraft-learning.github.io/educraft-ai/`. It is separate from the owner's portfolio and his other accounts.
+Each merge into `main` runs the tests and then updates the site (`.github/workflows/site.yml`). If a test fails, the
+live site stays as it was. The workflow does nothing while the repository is outside that organization.
 
-| Cloudflare setting | Value |
-|---|---|
-| Production branch | `main` |
-| Build command | `pip install numpy && python -m app export site --demos-only` |
-| Output folder | `site` |
-
-Each merge into `main` then updates the site. Check that the tests passed before merging. For another host:
+For another host:
 
 `python -m app export site` writes plain files. Upload the folder, or a ZIP of it, to any static host.
 The studio is not part of it: lessons are created on your own computer, then exported again.
