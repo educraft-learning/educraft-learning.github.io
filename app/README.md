@@ -23,6 +23,12 @@ python -m app export site  # learner site for any static host
 Every save keeps the older version. Delete removes the lesson, all its versions and its ratings.
 Photos are never stored.
 
+## Putting the learner site online
+
+`python -m app export site` writes plain files. Upload the folder, or a ZIP of it, to any static host.
+The studio is not part of it: lessons are created on your own computer, then exported again.
+Character names chosen on the Friends page stay in each visitor's browser.
+
 ## Artwork
 
 `static/art/` holds the owner's characters and pictures as WebP files. If they are missing, the site still

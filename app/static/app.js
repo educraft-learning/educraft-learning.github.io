@@ -8,6 +8,8 @@ const CAST = [
   ["pip", "Pip", "Cheers you on"], ["shosho", "Shosho", "Scientist, tells every lesson"], ["yaso", "Yaso", "Gives hints"],
   ["yoma", "Yoma", "Sets the challenge"], ["younes", "Younes", "Loves to try"]];
 const NAME = Object.fromEntries(CAST.map(c => [c[0], c[1]]));
+/* Families may rename the friends. Names stay in this browser. */
+const nameOf = id => { const v = store.get("names", {})[id]; return typeof v === "string" && v.trim() ? v.trim().slice(0, 16) : NAME[id] || NAME.khokha; };
 const AR = {
   "Explore": "استكشف", "My Library": "مكتبتي", "Print Studio": "الطباعة", "Friends": "الأصدقاء", "About": "عن الموقع",
   "Turn lessons into": "حوّل الدروس إلى", "adventures!": "مغامرات!",
@@ -22,6 +24,8 @@ const AR = {
   "Color": "ملوّنة", "Ink saver": "توفير الحبر", "Print or save PDF": "اطبع أو احفظ PDF", "My Learning Library": "مكتبتي التعليمية", "Science lessons": "دروس العلوم",
   "My lessons": "دروسي", "About & privacy": "عن الموقع والخصوصية", "About EduCraft": "عن EduCraft", "Clear quiz scores": "امسح النتائج", "Cleared": "تم المسح",
   "Asks big questions": "تسأل أسئلة كبيرة", "Sums it up": "يلخّص", "Spots things": "يلاحظ", "Cheers you on": "يشجّعك", "Scientist, tells every lesson": "العالِمة، تشرح كل الدروس",
+  "Give your friends any names you like. Use first names or nicknames only. Names stay in this browser.": "سمِّ أصدقاءك كما تحب، مثل أسماء أولادك. اكتب الاسم الأول أو اسم الدلع فقط. الأسماء تبقى في هذا المتصفح.",
+  "Save names": "احفظ الأسماء", "Restore names": "أرجع الأسماء الأصلية", "Saved": "تم الحفظ",
   "Gives hints": "يعطي تلميحات", "Sets the challenge": "تطرح التحدي", "Loves to try": "يحب التجربة", "Goal": "الهدف"
 };
 const store = {
@@ -34,6 +38,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": 
 const icon = (n, c = "") => `<svg class="i ${c}" viewBox="0 0 24 24" aria-hidden="true">${window.ICONS[n]}</svg>`;
 const art = n => `art/${esc(n)}.webp`;
 const face = (n, alt = "") => `<img src="${art(n)}" alt="${alt}" width="128" height="128">`;
+const tagged = id => `<span class="tagged">${face(id)}<span class="tag"><bdi>${esc(nameOf(id))}</bdi></span></span>`;
 const back = (to = "home") => `<a class="back" href="#${to}">${icon("arrow-left", "flip")}${t("All adventures")}</a>`;
 const $ = (s, root = main) => root.querySelector(s), $$ = (s, root = main) => [...root.querySelectorAll(s)];
 const on = (s, f) => $$(s).forEach((e, i) => e.addEventListener("click", () => f(e, i)));
@@ -43,7 +48,7 @@ function card(l, i) {
   return `<a class="card adv ${esc(l.color)}" href="#lesson-${esc(l.id)}"><img src="${art(l.art)}" alt="" loading="lazy"><span class="num">${i + 1}</span>
   <div><h3 lang="en"><bdi>${esc(l.title)}</bdi></h3><p lang="en"><bdi>${esc(l.question)}</bdi></p><span class="arrow">${icon("arrow-right", "flip")}</span></div></a>`;
 }
-const cast = () => `<div class="cast">${CAST.map(c => `<div>${face(c[0])}<b>${c[1]}</b><small>${t(c[2])}</small></div>`).join("")}</div>`;
+const cast = () => `<div class="cast">${CAST.map(c => `<div>${tagged(c[0])}<small>${t(c[2])}</small></div>`).join("")}</div>`;
 const download = () => DATA.mode === "web" || DATA.mode === "studio" ? `<a class="btn" href="educraft-offline.zip" download>${icon("download")}${t("Download offline")}</a>` : "";
 
 const VIEWS = {
@@ -63,7 +68,18 @@ const VIEWS = {
     <h2>${t("Science lessons")}</h2><div class="grid">${demo.map(card).join("")}</div></div>`;
     window.manageLessons?.($("#manage"), mine);
   },
-  friends() { main.innerHTML = `<div class="wrap">${back()}<section class="friends"><h1>${t("Adventure friends")}</h1>${cast()}</section></div>`; },
+  friends() {
+    main.innerHTML = `<div class="wrap">${back()}<section class="friends"><h1>${t("Adventure friends")}</h1><p>${t("Give your friends any names you like. Use first names or nicknames only. Names stay in this browser.")}</p>
+    <form id="names"><div class="cast">${CAST.map(c => `<div>${tagged(c[0])}<small>${t(c[2])}</small><input type="text" id="name-${c[0]}" maxlength="16" autocomplete="off" value="${esc(nameOf(c[0]))}" aria-label="${c[1]}"></div>`).join("")}</div>
+    <div class="row" style="margin-top:20px"><button class="btn go">${t("Save names")}</button><button class="btn" id="restore" type="button">${t("Restore names")}</button><span role="status" id="said"></span></div></form></section></div>`;
+    CAST.forEach((c, i) => $("#name-" + c[0]).addEventListener("input", e => { $$(".tag bdi")[i].textContent = e.target.value.trim() || c[1]; }));
+    $("#names").addEventListener("submit", e => {
+      e.preventDefault();
+      store.set("names", Object.fromEntries(CAST.map(c => [c[0], $("#name-" + c[0]).value.trim()]).filter(([id, v]) => v && v !== NAME[id])));
+      $("#said").textContent = t("Saved");
+    });
+    on("#restore", () => { store.set("names", {}); VIEWS.friends(); $("#said").textContent = t("Saved"); });
+  },
   about() {
     main.innerHTML = `<div class="wrap">${back()}<h1>${t("About EduCraft")}</h1><div class="card" style="display:grid;gap:14px">${lang === "ar" ? `
     <p>من حق كل طفل أن يستكشف العلوم مجانًا، حتى بدون إنترنت.</p><p>لا إعلانات ولا تتبّع ولا حسابات للأطفال. نتائج الاختبارات تبقى في هذا المتصفح فقط.</p>
@@ -97,8 +113,8 @@ function study(l) {
     body.innerHTML = `<div class="card study"><div style="display:grid;gap:12px"><div class="scenepic"><img src="${art(l.study_art || l.art)}" alt="">${l.scenes.map((x, i) =>
       x.spot ? `<button class="spot" type="button" style="left:${+x.spot[0]}%;top:${+x.spot[1]}%" aria-pressed="${i === at}" aria-label="${i + 1}. ${esc(x.heading)}">${i + 1}</button>` : "").join("")}</div>
       ${l.scenes[0].spot ? `<p>${t("Pick a number in the picture to explore.")}</p>` : ""}
-      <div class="say">${face(l.asker in NAME ? l.asker : "khokha")}<p><b>${NAME[l.asker] || "Khokha"}</b><bdi lang="en">${esc(l.question)}</bdi></p></div></div>
-      <div class="scene" lang="en" dir="ltr"><div class="row">${`<img src="${art("shosho")}" alt="" width="64" height="64">`}<span class="who">Shosho · ${at + 1} / ${l.scenes.length}</span></div>
+      <div class="say">${face(l.asker in NAME ? l.asker : "khokha")}<p><b><bdi>${esc(nameOf(l.asker))}</bdi></b><bdi lang="en">${esc(l.question)}</bdi></p></div></div>
+      <div class="scene" lang="en" dir="ltr"><div class="row">${`<img src="${art("shosho")}" alt="" width="64" height="64">`}<span class="who"><bdi>${esc(nameOf("shosho"))}</bdi> · ${at + 1} / ${l.scenes.length}</span></div>
       <h2 tabindex="-1" id="sh">${esc(s.heading)}</h2><p>${esc(s.text)}</p><audio controls preload="metadata" src="${esc(s.audio)}" aria-label="Shosho reads this scene"></audio>
       <div class="row">${at ? `<button class="btn" id="prev" type="button" aria-label="Previous scene">${icon("arrow-left")}</button>` : ""}
       ${last ? `<a class="btn go" href="#lesson-${esc(l.id)}-play">${t("Play a game")}${icon("arrow-right")}</a>` : `<button class="btn go" id="next" type="button">${t("Next scene")}${icon("arrow-right")}</button>`}</div></div></div>
@@ -119,8 +135,8 @@ function play(l) {
   const frame = (who, title, text, inner) => {
     body.innerHTML = `<div class="card" style="display:grid;gap:14px">${l.pairs.length >= 2 && words.length ? `<div class="row">${[["match", "Match the clues"], ["word", "Build the word"]].map(m =>
       `<button class="btn ${m[0] === mode ? "sel" : ""}" data-m="${m[0]}" type="button">${t(m[1])}</button>`).join("")}</div>` : ""}
-      <div class="banner">${face(who)}<div><b>${NAME[who]}</b><h2>${t(title)}</h2><p>${t(text)}</p></div>${face("yaso")}</div>${inner}
-      <p class="msg" role="status" id="msg"></p><div class="row"><button class="btn" id="again" type="button">${icon("rotate-ccw")}${t("Start over")}</button><button class="btn" id="hint" type="button">${icon("lightbulb")}Yaso · ${t("Hint")}</button>
+      <div class="banner">${tagged(who)}<div><h2>${t(title)}</h2><p>${t(text)}</p></div>${tagged("yaso")}</div>${inner}
+      <p class="msg" role="status" id="msg"></p><div class="row"><button class="btn" id="again" type="button">${icon("rotate-ccw")}${t("Start over")}</button><button class="btn" id="hint" type="button">${icon("lightbulb")}<bdi>${esc(nameOf("yaso"))}</bdi> · ${t("Hint")}</button>
       <a class="btn go" href="#lesson-${esc(l.id)}-quiz">${t("Take quiz")}${icon("arrow-right", "flip")}</a></div></div>`;
     on("[data-m]", b => { mode = b.dataset.m; start(); }); on("#again", () => start());
   };
@@ -136,10 +152,10 @@ function play(l) {
       tries++;
       if (l.pairs[+b.dataset.i].match === l.pairs[pick].match) {
         const a = $(`.l[data-i="${pick}"]`); [a, b].forEach(x => { x.classList.add("ok"); x.disabled = true; }); a.setAttribute("aria-pressed", "false");
-        done++; say(done === l.pairs.length ? `Pip: You found them all in ${tries} tries!` : `Yes! ${l.pairs[pick].term}: ${l.pairs[pick].match}.`, true); pick = null;
+        done++; say(done === l.pairs.length ? `${nameOf("pip")}: You found them all in ${tries} tries!` : `Yes! ${l.pairs[pick].term}: ${l.pairs[pick].match}.`, true); pick = null;
       } else { b.classList.add("no"); setTimeout(() => b.classList.remove("no"), 700); say(`Not that one. Think about ${l.pairs[pick].term}.`); }
     });
-    on("#hint", () => { const i = pick ?? +$(".l:not(.ok)")?.dataset.i; if (l.pairs[i]) say(`Yaso: the clue for ${l.pairs[i].term} starts with “${l.pairs[i].match.split(" ").slice(0, 2).join(" ")}…”`); });
+    on("#hint", () => { const i = pick ?? +$(".l:not(.ok)")?.dataset.i; if (l.pairs[i]) say(`${nameOf("yaso")}: the clue for ${l.pairs[i].term} starts with “${l.pairs[i].match.split(" ").slice(0, 2).join(" ")}…”`); });
   }
   function word() {
     const w = words[at % words.length].toUpperCase(), clue = l.pairs.find(p => p.term.toUpperCase().endsWith(w)).match; let got = "";
@@ -150,9 +166,9 @@ function play(l) {
       if (b.disabled) return;
       if (b.textContent !== w[got.length]) { b.classList.add("no"); setTimeout(() => b.classList.remove("no"), 500); return say("Try another letter."); }
       $$(".slot")[got.length].textContent = b.textContent; got += b.textContent; b.disabled = true; b.classList.add("ok");
-      if (got === w) { say(`Pip: ${w}! Well done!`, true); $("#nw").hidden = words.length < 2; } else say("");
+      if (got === w) { say(`${nameOf("pip")}: ${w}! Well done!`, true); $("#nw").hidden = words.length < 2; } else say("");
     });
-    on("#hint", () => say(`Yaso: the next letter is ${w[got.length] || "done"}.`)); on("#nw", () => { at++; word(); });
+    on("#hint", () => say(`${nameOf("yaso")}: the next letter is ${w[got.length] || "done"}.`)); on("#nw", () => { at++; word(); });
   }
   start();
 }
@@ -163,7 +179,7 @@ function quiz(l) {
   function draw() {
     if (at === qs.length) {
       const all = store.get("scores", {}); all[l.id] = Math.max(all[l.id] || 0, score); store.set("scores", all);
-      body.innerHTML = `<div class="card" style="display:grid;gap:14px;justify-items:center;text-align:center">${face("pip")}<h2>${score} / ${qs.length}</h2><p>${score === qs.length ? "Amazing, scientist!" : "Good work! Listen to Shosho again and try once more."}</p>
+      body.innerHTML = `<div class="card" style="display:grid;gap:14px;justify-items:center;text-align:center">${face("pip")}<h2>${score} / ${qs.length}</h2><p>${score === qs.length ? "Amazing, scientist!" : `Good work! Listen to ${esc(nameOf("shosho"))} again and try once more.`}</p>
         <p>${t("Your best score")}: ${all[l.id]} / ${qs.length}</p><div class="row"><button class="btn" id="again" type="button">${t("Try again")}</button><a class="btn go" href="#home">${t("All adventures")}</a></div></div>`;
       return on("#again", () => { at = score = 0; draw(); });
     }
