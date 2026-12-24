@@ -4,4 +4,4 @@ Read PROJECT_CHARTER.md, MASTER_PLAN.md, GOLDEN_REFERENCE.md, DECISIONS.md, PROG
 
 Owner language decision: English-first, Arabic optional, multilingual-ready. See LANGUAGE_POLICY.md. Prioritize English prototype and benchmark work; Arabic support is separately validated and must not delay English release.
 
-Live site: `main` is published automatically. Work on a branch, open a pull request into `main`, and let the owner merge it. Never put textbook photos or lessons made from a copyrighted textbook in the repository.
+Live site: `main` is meant to be published automatically on its own address, never on the owner's portfolio domain (shamsinsights.com). Work on a branch, open a pull request into `main`, and let the owner merge it. Never put textbook photos or lessons made from a copyrighted textbook in the repository.

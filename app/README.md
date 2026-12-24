@@ -25,8 +25,16 @@ Photos are never stored.
 
 ## Putting the learner site online
 
-Every merge into `main` runs the tests and then updates the GitHub Pages site (`.github/workflows/site.yml`).
-If a test fails, the live site stays as it was. For another host:
+The site gets its own address on Cloudflare Pages, connected to this repository. It must not use GitHub Pages:
+the owner's account would place it under his portfolio domain, which he does not want.
+
+| Cloudflare setting | Value |
+|---|---|
+| Production branch | `main` |
+| Build command | `pip install numpy && python -m app export site --demos-only` |
+| Output folder | `site` |
+
+Each merge into `main` then updates the site. Check that the tests passed before merging. For another host:
 
 `python -m app export site` writes plain files. Upload the folder, or a ZIP of it, to any static host.
 The studio is not part of it: lessons are created on your own computer, then exported again.
