@@ -41,11 +41,12 @@ def raise_pitch(samples, ratio: float):
 
 
 def load_engine(folder=None):
-    folder = Path(folder or os.environ.get("EDUCRAFT_VOICE_MODELS", "private/voice-models"))
+    folder = Path(folder or os.environ.get("EDUCRAFT_VOICE_MODELS")
+                  or Path(__file__).resolve().parent.parent / "private" / "voice-models")
     for name, expected in MODEL_FILES.items():
         path = folder / name
         if not path.exists():
-            raise RuntimeError(f"Missing voice model: {path}")
+            raise RuntimeError("Shosho's voice files are missing. Run: python -m app setup")
         if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
             raise ValueError(f"Unexpected voice model contents: {name}")
     from kokoro_onnx import Kokoro

@@ -86,7 +86,7 @@ def read_pages(paths, engine=None) -> dict:
             attention.append("No text found; retake the photo")
         pages.append({"page": number, "sha256": hashlib.sha256(Path(path).read_bytes()).hexdigest(),
                       "text": "\n".join(line["text"] for line in lines), "review_required": True,
-                      "lines": lines, "set_aside": aside, "attention": attention})
+                      "lines": lines, "set_aside": aside, "size": list(image.size), "attention": attention})
     return {"language": "en", "pages": pages}
 
 
