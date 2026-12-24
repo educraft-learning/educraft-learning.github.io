@@ -1,0 +1,40 @@
+name: Prototype tests
+on:
+  push:
+    branches: [main, prototype/artifact-memory]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install OCR and speech dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng fonts-dejavu-core espeak-ng
+          espeak-ng --version
+          espeak-ng --voices=ar
+          python -m pip install Pillow==13.0.0 pytesseract==0.3.13 packaging==26.4
+          python -m pip install -r research/requirements-local-ai.txt
+      - name: Run prototype tests
+        run: python -m unittest discover -s prototype -p 'test_*.py' -v
+      - name: Build and verify synthetic demo
+        run: |
+          python prototype/demo.py demo.zip
+          python prototype/demo.py demo-repeat.zip
+          cmp demo.zip demo-repeat.zip
+          python -m zipfile -t demo.zip
+      - name: Build the learner site
+        run: python -m app export site-out --demos-only
+      - uses: actions/upload-artifact@v4
+        with:
+          name: educraft-synthetic-demo
+          path: demo.zip
+          if-no-files-found: error
+          retention-days: 14

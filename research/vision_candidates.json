@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "status": "proposed_not_run",
+  "candidates": [
+    {
+      "id": "tesseract",
+      "role": "OCR baseline",
+      "model": "Tesseract 5.5.0"
+    },
+    {
+      "id": "qwen",
+      "role": "vision-language candidate",
+      "model": "Qwen/Qwen2.5-VL-3B-Instruct"
+    },
+    {
+      "id": "smolvlm",
+      "role": "lightweight vision-language candidate",
+      "model": "HuggingFaceTB/SmolVLM-Instruct"
+    }
+  ],
+  "protocol": {
+    "same_images": true,
+    "reviewed_reference_required": true,
+    "record": [
+      "model_revision",
+      "license_verified",
+      "hardware",
+      "peak_memory_mb",
+      "elapsed_seconds",
+      "raw_prediction",
+      "wer",
+      "label_precision",
+      "label_recall"
+    ],
+    "no_paid_api": true,
+    "public_fixtures_only": true,
+    "private_curriculum_requires_permission": true,
+    "selection": "Compare quality, resource use and verified license; no automatic winner."
+  }
+}

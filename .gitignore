@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# EduCraft: private inputs, generated lessons and downloaded models
+/private/
+/uploads/
+/scans/
+
+/site-out/
+/site/

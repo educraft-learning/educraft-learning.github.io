@@ -1,0 +1,6 @@
+# Optional: photo reading (ocr_photo.py) and Shosho's voice (narrator.py). CPU only.
+numpy==2.4.6
+onnxruntime==1.32.0
+rapidocr==3.10.1
+kokoro-onnx==0.6.1
+soundfile==0.14.0
