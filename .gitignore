@@ -227,7 +227,5 @@ __marimo__/
 /uploads/
 /scans/
 
-# Artwork waits for the owner's approval before it is published
-/app/static/art/*.webp
 /site-out/
 /site/

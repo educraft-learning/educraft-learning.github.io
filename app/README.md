@@ -42,7 +42,7 @@ Character names chosen on the Friends page stay in each visitor's browser.
 
 ## Artwork
 
-`static/art/` holds the owner's characters and pictures as WebP files. If they are missing, the site still
+`static/art/` holds the owner's characters and pictures as WebP files, published here with the owner's approval on 2026-12-24. If they are missing, the site still
 works without pictures. File names: `hero`, `plants`, `plants2`, `animals`, `animals2`, `space`, `body`, `earth`,
 `states`, `cactus`, `camouflage`, `healthy`, `moon`, `evening`, `ice`, `planets`, and one per character
 (`shosho`, `pip`, `khokha`, `mody`, `younes`, `anous`, `yaso`, `yoma`).
