@@ -1,7 +1,7 @@
 name: Prototype tests
 on:
   push:
-    branches: [prototype/artifact-memory]
+    branches: [main, prototype/artifact-memory]
   pull_request:
 permissions:
   contents: read

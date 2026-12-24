@@ -25,6 +25,9 @@ Photos are never stored.
 
 ## Putting the learner site online
 
+Every merge into `main` runs the tests and then updates the GitHub Pages site (`.github/workflows/site.yml`).
+If a test fails, the live site stays as it was. For another host:
+
 `python -m app export site` writes plain files. Upload the folder, or a ZIP of it, to any static host.
 The studio is not part of it: lessons are created on your own computer, then exported again.
 Character names chosen on the Friends page stay in each visitor's browser.

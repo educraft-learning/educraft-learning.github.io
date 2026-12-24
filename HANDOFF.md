@@ -27,3 +27,5 @@ CP012–013 (prototype/artifact-memory): local content-addressed store, linked m
 CP065 (branch claude/shosho-voice-and-photo-reading, 2026-12-24): Shosho narrator, local photo reading and module contract fixes. Read research/CP065_HANDOFF.md first. It supersedes the older "tests NOT RUN" notes above. Website, print layout and pipeline.py untouched, to avoid conflicts with unpushed Codex work.
 
 CP066 (2026-12-24): working app in `app/`, from page photos to an offline lesson. Read research/CP066_HANDOFF.md first.
+
+2026-12-23 owner reaffirmation: education and open-source learning are the mission. Adopt DATA_ETHICS_CHARTER.md as a release requirement; transparent contribution consent, no sale of user data, no unrelated exploitation, rights-cleared reuse only. Public code and reproducible learning resources, not private user data. Formal open-source license remains pending selection; no noncommercial restriction implied for downstream open-source users. Next implement consent and feedback gates; implementation and legal review pending.
