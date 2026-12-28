@@ -14,8 +14,8 @@ def demos() -> tuple[list[dict], dict[str, bytes]]:
     lessons = json.loads((DEMOS / "lessons.json").read_text("utf-8"))
     files = {}
     for lesson in lessons:
-        for scene in lesson["scenes"]:
-            files[scene["audio"]] = (DEMOS / scene["audio"]).read_bytes()
+        for spoken in lesson["scenes"] + [q for one in lesson.get("sets", []) for q in one]:
+            files[spoken["audio"]] = (DEMOS / spoken["audio"]).read_bytes()
     return lessons, files
 
 

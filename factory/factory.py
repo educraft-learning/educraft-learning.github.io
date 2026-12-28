@@ -236,8 +236,15 @@ def found_in(quote, text, share=0.75):
     return len(quote) >= 8 and same >= share * len(quote)
 
 
-def place(quote, page_text):
-    return SequenceMatcher(None, plain(page_text), plain(quote), autojunk=False).find_longest_match().a
+def best_place(quote, page_text):
+    """(likeness, position) of the words on the page that are most like the quote, so twin sentences stay apart."""
+    words, said = plain(page_text).split(), plain(quote)
+    size, best = len(said.split()), (0.0, 0)
+    for i in range(max(1, len(words) - size + 1)):
+        score = SequenceMatcher(None, " ".join(words[i:i + size]), said, autojunk=False).ratio()
+        if score > best[0] + 1e-9:
+            best = (score, i)
+    return best
 
 
 def check_facts(answer, texts):
@@ -248,10 +255,11 @@ def check_facts(answer, texts):
             if plain(quote) in seen or len(quote.split()) < 3:
                 continue
             seen.add(plain(quote))
-            page = next((p for p, text in texts.items() if found_in(quote, text, 0.8)), None)
+            seen_on = {p: best_place(quote, text) for p, text in texts.items() if found_in(quote, text, 0.8)}
+            page = max(seen_on, key=lambda p: (round(seen_on[p][0], 3), p == x.get("page"))) if seen_on else None
             told = x.get("page") if x.get("page") in texts else last[0]
             # A sentence the reader missed keeps the place the model gave it: right after the one before.
-            last = (page, float(place(quote, texts[page]))) if page else (told, last[1] + 0.01 if told == last[0] else 0.0)
+            last = (page, float(seen_on[page][1])) if page else (told, last[1] + 0.01 if told == last[0] else 0.0)
             facts.append({"page": last[0], "quote": quote, "place": last[1], "read": page is not None})
     if sum(x["read"] for x in facts) < 2:
         raise ValueError("the quotes must be copied exactly from the pages")
