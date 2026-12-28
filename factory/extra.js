@@ -222,12 +222,16 @@ printView = function (l) {
       s.style.setProperty("--page", s.scrollHeight > page ? "0" : page + "px"); s.style.zoom = Math.min(1, (b.clientWidth - 28) / 703);
     });
   };
+  let sheets;
   const draw = () => {
     const x = LESSONS.find(y => y.id === $("#pl").value), which = $("#pm").value === "all" ? [0, 1, 2, 3] : [+$("#pm").value];
     $("#ps").innerHTML = which.map(m => modelSheet(x, m, $("#pk").value === "k", $("#pi").value === "i", $("#pg").value === "y")).join("");
     let st = document.getElementById("page"); if (!st) { st = document.createElement("style"); st.id = "page"; document.head.append(st); }
     st.textContent = `@page{size:${$("#pp").value === "A4" ? "A4" : "letter"};margin:10mm 12mm}`; fit();
-    $$("#ps img").forEach(i => i.decode?.().catch(() => { }));
+    const wall = new Image(); wall.src = art(x.sheet_art || x.art);
+    // Print only when every picture is on the sheet, but never keep a parent waiting for a broken one.
+    const ready = Promise.race([Promise.all([wall, ...$$("#ps img")].map(i => i.decode().catch(() => { }))), new Promise(go => setTimeout(go, 8000))]);
+    sheets = ready; $("#pb").disabled = true; ready.then(() => { if (sheets === ready && $("#pb")) $("#pb").disabled = false; });
   };
   $$("select").forEach(x => x.addEventListener("change", draw)); on("#pb", () => window.print()); draw(); addEventListener("resize", fit); document.fonts?.ready.then(fit);
 };
